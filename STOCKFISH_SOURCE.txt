@@ -1,0 +1,12 @@
+Stockfish.js 17.1.0, single-threaded Lite web build
+Copyright (c) 2025 Chess.com, LLC, the Stockfish authors and contributors.
+License: GNU GPL version 3 (see STOCKFISH_LICENSE.txt and STOCKFISH_AUTHORS.txt).
+The JavaScript and WebAssembly binaries are unmodified from the published npm package:
+https://www.npmjs.com/package/stockfish/v/17.1.0
+https://unpkg.com/stockfish@17.1.0/
+Corresponding source code, including build scripts and instructions:
+https://github.com/nmrugg/stockfish.js/tree/602fd7e1a571a2be71f242942db90483731f2a1f
+https://github.com/nmrugg/stockfish.js/archive/602fd7e1a571a2be71f242942db90483731f2a1f.tar.gz
+Network weights are documented in the Stockfish.js source and engine header.
+Official Stockfish project: https://github.com/official-stockfish/Stockfish
+Stockfish is used as a separate engine via UCI over a Web Worker.
